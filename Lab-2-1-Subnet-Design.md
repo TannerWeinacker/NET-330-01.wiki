@@ -10,6 +10,7 @@
 * For these commands to work you will need to select the specific port you want to change
 * To do this, use the command: Interface FastEthernet0/x
 * To change a port to an Access port use this command: switchport mode access
+* switchport trunk encapsulation dot1q
 * To change a port to a Trunk port use the command: switchport mode trunk
 ## Configuring interfaces in "ranges"
 * To configure interfaces in ranges use this command: (config)interface range FastEthernet 0/x-y
