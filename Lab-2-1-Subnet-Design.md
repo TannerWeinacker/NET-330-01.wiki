@@ -14,3 +14,4 @@
 * To change a port to a Trunk port use the command: switchport mode trunk
 ## Configuring interfaces in "ranges"
 * To configure interfaces in ranges use this command: (config)interface range FastEthernet 0/x-y
+* (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
