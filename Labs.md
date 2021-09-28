@@ -2,3 +2,4 @@
 * [[ Lab 2-1 Subnet Design ]]
 * [[ Lab 3-3 DHCP Server ]]
 * [[ Lab 4-1 Small Enterprise ]]
+* [[ Lab 5-1 Nat Configuration ]]
