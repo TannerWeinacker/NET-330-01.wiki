@@ -3,3 +3,4 @@
 * [[ Lab 3-3 DHCP Server ]]
 * [[ Lab 4-1 Small Enterprise ]]
 * [[ Lab 5-1 Nat Configuration ]]
+* [[ Lab 5-2 Pat Configuration ]]
