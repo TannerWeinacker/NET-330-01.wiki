@@ -8,5 +8,5 @@
 * (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
 * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 ## USE PAST TECH JOURNALS FOR ANY FURTHER QUESTION ABOUT SETTING UP DHCP OR VLANS
-* [[ ]]
-* [[ ]]
+* [[ Lab 2 1 Subnet Design ]]
+* [[ Lab 3 3 DHCP Server ]]
