@@ -4,3 +4,4 @@
 * [[ Lab 4-1 Small Enterprise ]]
 * [[ Lab 5-1 Nat Configuration ]]
 * [[ Lab 5-2 Port Address Translation Configuration ]]
+* [[ Lab 7-2 OSPF ]]
