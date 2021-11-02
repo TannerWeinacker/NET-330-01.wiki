@@ -10,5 +10,10 @@
 * From the internal router, you will want to set the default route to the ip address of the ISP using the command: default route _IP address_ _Subnetmask_
 * Use the command _default-information originate_ in ospf config to send a default route to the other routers in the area
 * use _redistribute ospf 1_ in BGP config to advertise co routes to the entire area
-
+### Deine Router instance
+* router bgp AS_NUMBER_FOR_ROUTER
+### Identify peers
+* In config-router: _neighbor (IP of peer) remote-as (as number of peer)_
+### Advertising within the AS
+* In config-router: _network (IP Address) mask (Subnet)_
  
