@@ -6,3 +6,4 @@
 * [[ Lab 5-2 Port Address Translation Configuration ]]
 * [[ Lab 7-2 OSPF ]]
 * [[ Lab 8-2 BGP ]]
+* [[ Lab 9-1 VPN ]]
